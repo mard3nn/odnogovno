@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <audio id="bg-music" preload="auto" loop></audio>
+
+  <div id="intro-layer" aria-hidden="true"></div>
+
+  <main id="main-stage">
+    <div class="slide-slot" data-slot="0">
+      <div class="slide-bg-frame">
+        <img class="slide-bg-img" alt="">
+        <div class="bg-grade-haze"></div>
+        <div class="bg-grade-glaze"></div>
+        <div class="bg-grade-grain"></div>
+      </div>
+      <div class="slide-fg-layer">
+        <img class="slide-fg-img" alt="">
+      </div>
+    </div>
+
+    <div class="slide-slot" data-slot="1">
+      <div class="slide-bg-frame">
+        <img class="slide-bg-img" alt="">
+        <div class="bg-grade-haze"></div>
+        <div class="bg-grade-glaze"></div>
+        <div class="bg-grade-grain"></div>
+      </div>
+      <div class="slide-fg-layer">
+        <img class="slide-fg-img" alt="">
+      </div>
+    </div>
+
+    <div class="stage-bottom-scrim"></div>
+  </main>
+
+  <div id="brand-corner">
+    <img id="corner-logo-img" src="img/gomigrad%202.png" alt="">
+  </div>
+
+  <div id="loading-hud">
+    <div class="loading-main-row">
+      <span id="loading-status">Загрузка сервера</span>
+      <span id="loading-percent">0%</span>
+      <img class="gta-spinner" src="img/spinner.png" alt="">
+    </div>
+    <div id="loading-bar-track">
+      <div id="loading-bar-fill"></div>
+    </div>
+    <div id="loading-subinfo"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="assets.js"></script>
+  <script src="js/gmod.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
