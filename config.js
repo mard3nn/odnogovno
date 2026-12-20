@@ -11,23 +11,6 @@ window.LOADSCREEN_CONFIG = {
     fadeInMs: 600
   },
 
-  intro: {
-    enabled: true,
-    sequence: [
-      {
-        type: "image",
-        src: "img/gomigrad 2.png",
-        startMs: 600,
-        endMs: 4200,
-        fadeInMs: 500,
-        fadeOutMs: 550,
-        scaleFrom: 1.08,
-        scaleTo: 0.74
-      }
-    ],
-    mainScreenStartMs: 4800
-  },
-
   slides: {
     durationMs: 8000,
     fadeOutMs: 850,

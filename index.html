@@ -9,16 +9,16 @@
 <body>
   <audio id="bg-music" preload="auto" loop></audio>
 
-  <div id="intro-layer" aria-hidden="true"></div>
-
-  <main id="main-stage">
+  <div id="main-stage">
     <div class="slide-slot" data-slot="0">
       <div class="slide-bg-frame">
         <img class="slide-bg-img" alt="">
         <div class="bg-grade-haze"></div>
-        <div class="bg-grade-glaze"></div>
         <div class="bg-grade-grain"></div>
       </div>
+      <svg class="slide-poly-mask" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="slide-poly-path" d="M0 0 H100 V100 H0 Z M11.5 17.5 L87.2 16.2 L90.8 78.6 L11.0 79.8 Z" fill="#000000" fill-rule="evenodd"></path>
+      </svg>
       <div class="slide-fg-layer">
         <img class="slide-fg-img" alt="">
       </div>
@@ -28,16 +28,18 @@
       <div class="slide-bg-frame">
         <img class="slide-bg-img" alt="">
         <div class="bg-grade-haze"></div>
-        <div class="bg-grade-glaze"></div>
         <div class="bg-grade-grain"></div>
       </div>
+      <svg class="slide-poly-mask" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="slide-poly-path" d="M0 0 H100 V100 H0 Z M11.5 17.5 L87.2 16.2 L90.8 78.6 L11.0 79.8 Z" fill="#000000" fill-rule="evenodd"></path>
+      </svg>
       <div class="slide-fg-layer">
         <img class="slide-fg-img" alt="">
       </div>
     </div>
 
     <div class="stage-bottom-scrim"></div>
-  </main>
+  </div>
 
   <div id="brand-corner">
     <img id="corner-logo-img" src="img/gomigrad%202.png" alt="">

@@ -38,7 +38,7 @@
     if (uiCfg.translateGmodStatus === false) return raw;
     if (STATUS_MAP[raw]) return STATUS_MAP[raw];
 
-    var trimmed = String(raw).trim();
+    var trimmed = String(raw).replace(/^\s+|\s+$/g, "");
     if (STATUS_MAP[trimmed]) return STATUS_MAP[trimmed];
 
     if (/^Mounting\s+/i.test(trimmed)) {
@@ -58,6 +58,17 @@
 
   function el(id) {
     return document.getElementById(id);
+  }
+
+  function setVisibleClass(node, on) {
+    if (!node) return;
+    if (on) {
+      if (node.className.indexOf("visible") === -1) {
+        node.className = (node.className ? node.className + " " : "") + "visible";
+      }
+    } else {
+      node.className = node.className.replace(/\bvisible\b/g, "").replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");
+    }
   }
 
   function renderHud() {
@@ -81,18 +92,18 @@
     if (pctEl) {
       if (hasProgress) {
         pctEl.textContent = pct + "%";
-        pctEl.classList.add("visible");
+        setVisibleClass(pctEl, true);
       } else {
-        pctEl.classList.remove("visible");
+        setVisibleClass(pctEl, false);
       }
     }
 
     if (barTrack && barFill) {
       if (hasProgress && uiCfg.showProgressBar !== false) {
-        barTrack.classList.add("visible");
+        setVisibleClass(barTrack, true);
         barFill.style.width = pct + "%";
       } else {
-        barTrack.classList.remove("visible");
+        setVisibleClass(barTrack, false);
       }
     }
 
@@ -169,7 +180,9 @@
     renderHud: renderHud
   };
 
-  document.addEventListener("DOMContentLoaded", function () {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", renderHud);
+  } else {
     renderHud();
-  });
+  }
 })();
