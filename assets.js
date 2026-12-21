@@ -3,14 +3,13 @@ window.LOADSCREEN_ASSETS = {
     "bgs/bg1.png",
     "bgs/bg2.png",
     "bgs/bg3.png",
-    "bgs/bg4.png",
-    "bgs/bg5.png"
+    "bgs/bg4.png"
   ],
   fgs: [
     "fgs/fg1.png",
     "fgs/fg2.png",
     "fgs/fg3.png",
     "fgs/fg4.png",
-    "bgs/fg5.png"
+    "fgs/fg5.png"
   ]
 };
