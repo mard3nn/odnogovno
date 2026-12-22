@@ -7,6 +7,7 @@ window.LOADSCREEN_ASSETS = {
     "bgs/bg5.png"
   ],
   fgs: [
+    "fgs/b.png",
     "fgs/fg1.png",
     "fgs/fg2.png",
     "fgs/fg3.png",
