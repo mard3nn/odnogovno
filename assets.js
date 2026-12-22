@@ -1,5 +1,6 @@
 window.LOADSCREEN_ASSETS = {
   bgs: [
+    "bgs/203F711.JPG",
     "bgs/bg1.png",
     "bgs/bg2.png",
     "bgs/bg3.png",
